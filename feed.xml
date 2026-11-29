@@ -23,12 +23,22 @@
       <itunes:name>handlf</itunes:name>
       <itunes:email>handlf@users.noreply.github.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Fri, 27 Nov 2026 23:39:02 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 08:39:48 GMT</lastBuildDate>
+    <item>
+      <title>11月29日｜Codex生成｜Agent 评测要经得起真实数据规模</title>
+      <description>基于北京时间11月29日14:28的上游快照：10位 builder、20条推文、1期 Latent Space 对 Clay AI 负责人的访谈。重点讨论 Agent 评测如何覆盖真实数据规模、模型选择器与任务价值、旧界面设计迭代和独立开发者收费模式；给出公开数据上的可复验小实验。访谈里的商业数字和推文观点均保留出处与不确定性。</description>
+      <itunes:summary>基于北京时间11月29日14:28的上游快照：10位 builder、20条推文、1期 Latent Space 对 Clay AI 负责人的访谈。重点讨论 Agent 评测如何覆盖真实数据规模、模型选择器与任务价值、旧界面设计迭代和独立开发者收费模式；给出公开数据上的可复验小实验。访谈里的商业数字和推文观点均保留出处与不确定性。</itunes:summary>
+      <pubDate>Sun, 29 Nov 2026 08:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://handlf.github.io/ai-builders-signal-feed/ep/2026-11-29-codex</guid>
+      <enclosure url="https://github.com/handlf/ai-builders-signal-feed/releases/download/ep-2026-11-29-codex/2026-11-29-codex.mp3" length="7947636" type="audio/mpeg"/>
+      <itunes:duration>8:17</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>11月28日｜Codex生成｜让 Agent 的产出经得起亲手试用</title>
       <description>基于北京时间11月28日早间抓取、上游11月27日06:30 UTC的快照：12位 builder、18条推文、1期 Latent Space 访谈。重点讨论 Thariq Shihipar 的人工反馈循环、Zara Zhang 的 X 内容方法，以及 Aaron Levie 对 Agent 服务业的判断；给出 AI Agent 与自媒体可复验的小实验。商业数字和产品能力均按发帖人观点归属。</description>
       <itunes:summary>基于北京时间11月28日早间抓取、上游11月27日06:30 UTC的快照：12位 builder、18条推文、1期 Latent Space 访谈。重点讨论 Thariq Shihipar 的人工反馈循环、Zara Zhang 的 X 内容方法，以及 Aaron Levie 对 Agent 服务业的判断；给出 AI Agent 与自媒体可复验的小实验。商业数字和产品能力均按发帖人观点归属。</itunes:summary>
-      <pubDate>Fri, 27 Nov 2026 23:39:02 GMT</pubDate>
+      <pubDate>Sat, 28 Nov 2026 08:00:00 GMT</pubDate>
       <guid isPermaLink="false">https://handlf.github.io/ai-builders-signal-feed/ep/2026-11-28-codex</guid>
       <enclosure url="https://github.com/handlf/ai-builders-signal-feed/releases/download/ep-2026-11-28-codex/2026-11-28-codex.mp3" length="10073119" type="audio/mpeg"/>
       <itunes:duration>10:29</itunes:duration>
