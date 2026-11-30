@@ -23,7 +23,17 @@
       <itunes:name>handlf</itunes:name>
       <itunes:email>handlf@users.noreply.github.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Sun, 29 Nov 2026 08:39:48 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 08:32:28 GMT</lastBuildDate>
+    <item>
+      <title>11月30日｜Codex生成｜长时 Agent 的维护与创作者的亲历内容</title>
+      <description>基于北京时间11月30日14:40的 follow-builders 快照：11位 builder、20条推文、1期历史访谈。重点谈长时 Agent 的集成、升级、评测与人工介入，资讯摘要和亲历文章的不同价值，以及物理实验与现场反馈对 AI 产品的约束；给出公开数据上的可复验小实验。访谈和产品评价均保留来源与不确定性。</description>
+      <itunes:summary>基于北京时间11月30日14:40的 follow-builders 快照：11位 builder、20条推文、1期历史访谈。重点谈长时 Agent 的集成、升级、评测与人工介入，资讯摘要和亲历文章的不同价值，以及物理实验与现场反馈对 AI 产品的约束；给出公开数据上的可复验小实验。访谈和产品评价均保留来源与不确定性。</itunes:summary>
+      <pubDate>Mon, 30 Nov 2026 08:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://handlf.github.io/ai-builders-signal-feed/ep/2026-11-30-codex</guid>
+      <enclosure url="https://github.com/handlf/ai-builders-signal-feed/releases/download/ep-2026-11-30-codex/2026-11-30-codex.mp3" length="6759121" type="audio/mpeg"/>
+      <itunes:duration>7:02</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>11月29日｜Codex生成｜Agent 评测要经得起真实数据规模</title>
       <description>基于北京时间11月29日14:28的上游快照：10位 builder、20条推文、1期 Latent Space 对 Clay AI 负责人的访谈。重点讨论 Agent 评测如何覆盖真实数据规模、模型选择器与任务价值、旧界面设计迭代和独立开发者收费模式；给出公开数据上的可复验小实验。访谈里的商业数字和推文观点均保留出处与不确定性。</description>
