@@ -23,7 +23,17 @@
       <itunes:name>handlf</itunes:name>
       <itunes:email>handlf@users.noreply.github.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Mon, 30 Nov 2026 08:32:28 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 08:39:17 GMT</lastBuildDate>
+    <item>
+      <title>12月1日｜Codex生成｜写给人和 Agent 的内容，怎样验收并行效率</title>
+      <description>基于北京时间12月1日14:40的 follow-builders 快照：11位 builder、22条推文、1期今晨发布的 Latent Space 访谈。讨论 Peter Yang 提出的双重读者写作、Claude Projects 的并行任务公告、云端 Codex 效率说法的验证方式，以及脑连接图与脑模拟的证据边界。给出公开样本上的写作与多 Agent 对照实验；产品效果和受访者数字未独立核验。</description>
+      <itunes:summary>基于北京时间12月1日14:40的 follow-builders 快照：11位 builder、22条推文、1期今晨发布的 Latent Space 访谈。讨论 Peter Yang 提出的双重读者写作、Claude Projects 的并行任务公告、云端 Codex 效率说法的验证方式，以及脑连接图与脑模拟的证据边界。给出公开样本上的写作与多 Agent 对照实验；产品效果和受访者数字未独立核验。</itunes:summary>
+      <pubDate>Tue, 01 Dec 2026 08:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://handlf.github.io/ai-builders-signal-feed/ep/2026-12-01-codex</guid>
+      <enclosure url="https://github.com/handlf/ai-builders-signal-feed/releases/download/ep-2026-12-01-codex/2026-12-01-codex.mp3" length="8406132" type="audio/mpeg"/>
+      <itunes:duration>8:45</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>11月30日｜Codex生成｜长时 Agent 的维护与创作者的亲历内容</title>
       <description>基于北京时间11月30日14:40的 follow-builders 快照：11位 builder、20条推文、1期历史访谈。重点谈长时 Agent 的集成、升级、评测与人工介入，资讯摘要和亲历文章的不同价值，以及物理实验与现场反馈对 AI 产品的约束；给出公开数据上的可复验小实验。访谈和产品评价均保留来源与不确定性。</description>
