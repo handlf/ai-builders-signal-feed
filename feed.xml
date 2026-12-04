@@ -23,7 +23,17 @@
       <itunes:name>handlf</itunes:name>
       <itunes:email>handlf@users.noreply.github.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Thu, 03 Dec 2026 08:45:23 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 15:03:59 GMT</lastBuildDate>
+    <item>
+      <title>12月4日｜Codex生成｜多 Agent 协作要有交接与验收</title>
+      <description>基于北京时间12月4日14:30生成、晚间重新抓取的 follow-builders 快照：14位 builder、32条推文、1期 Latent Space 访谈。重点讨论机器人协作中的任务验收、内容同时服务人和 Agent、后量子基础设施声明的验证边界；给出自媒体十例工作流实验。产品功能、增长数字和观点按来源归属，未逐项独立实测。</description>
+      <itunes:summary>基于北京时间12月4日14:30生成、晚间重新抓取的 follow-builders 快照：14位 builder、32条推文、1期 Latent Space 访谈。重点讨论机器人协作中的任务验收、内容同时服务人和 Agent、后量子基础设施声明的验证边界；给出自媒体十例工作流实验。产品功能、增长数字和观点按来源归属，未逐项独立实测。</itunes:summary>
+      <pubDate>Fri, 04 Dec 2026 08:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://handlf.github.io/ai-builders-signal-feed/ep/2026-12-04-codex</guid>
+      <enclosure url="https://github.com/handlf/ai-builders-signal-feed/releases/download/ep-2026-12-04-codex/2026-12-04-codex.mp3" length="5730105" type="audio/mpeg"/>
+      <itunes:duration>5:58</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>12月3日｜Codex生成｜Agent 任务要验收，产品功能要复测</title>
       <description>基于北京时间12月3日14:41生成、16:35抓取的 follow-builders 素材：15位 builder、26条推文、1期 Latent Space 对 Sri Kosuri 的访谈。梳理 Gemini 与 Dots 的任务能力声明、Vercel MCP 与 traces、Codex app 产品删减讨论，并提出任务完成率、调用链路和十例功能试验。覆盖全部有内容的 builder；覆盖数字、产品可用性和科研观点均按来源归属，未作独立验证。</description>
