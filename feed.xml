@@ -23,7 +23,17 @@
       <itunes:name>handlf</itunes:name>
       <itunes:email>handlf@users.noreply.github.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Fri, 04 Dec 2026 15:03:59 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 08:34:03 GMT</lastBuildDate>
+    <item>
+      <title>12月5日｜Codex生成｜Agent 交付要有现场验收</title>
+      <description>基于北京时间12月5日14:27生成的 follow-builders 快照：13位 builder、25条推文、1期 Latent Space 对 Ode 的访谈。讨论前线部署、云端线程的本机边界、Agent 团队协作与内容工作流十例实验。融资、增长和产品声明按来源归属，未逐项独立核实。</description>
+      <itunes:summary>基于北京时间12月5日14:27生成的 follow-builders 快照：13位 builder、25条推文、1期 Latent Space 对 Ode 的访谈。讨论前线部署、云端线程的本机边界、Agent 团队协作与内容工作流十例实验。融资、增长和产品声明按来源归属，未逐项独立核实。</itunes:summary>
+      <pubDate>Sat, 05 Dec 2026 08:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://handlf.github.io/ai-builders-signal-feed/ep/2026-12-05-codex</guid>
+      <enclosure url="https://github.com/handlf/ai-builders-signal-feed/releases/download/ep-2026-12-05-codex/2026-12-05-codex.mp3" length="6103860" type="audio/mpeg"/>
+      <itunes:duration>6:21</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>12月4日｜Codex生成｜多 Agent 协作要有交接与验收</title>
       <description>基于北京时间12月4日14:30生成、晚间重新抓取的 follow-builders 快照：14位 builder、32条推文、1期 Latent Space 访谈。重点讨论机器人协作中的任务验收、内容同时服务人和 Agent、后量子基础设施声明的验证边界；给出自媒体十例工作流实验。产品功能、增长数字和观点按来源归属，未逐项独立实测。</description>
