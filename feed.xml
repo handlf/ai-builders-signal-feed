@@ -23,7 +23,17 @@
       <itunes:name>handlf</itunes:name>
       <itunes:email>handlf@users.noreply.github.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Sat, 05 Dec 2026 08:34:03 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 08:35:17 GMT</lastBuildDate>
+    <item>
+      <title>12月6日｜Codex生成｜Agent 越快，产品越要有边界</title>
+      <description>北京时间12月6日14:28上游快照：11位 builder、22条推文、1期 Jason Fried 访谈。讨论代理活动如何淹没人、产品功能膨胀、重构指标与验证循环。建议用十例真实任务量化耗时、返工和误报；外部产品与数字按来源归属。</description>
+      <itunes:summary>北京时间12月6日14:28上游快照：11位 builder、22条推文、1期 Jason Fried 访谈。讨论代理活动如何淹没人、产品功能膨胀、重构指标与验证循环。建议用十例真实任务量化耗时、返工和误报；外部产品与数字按来源归属。</itunes:summary>
+      <pubDate>Sun, 06 Dec 2026 08:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://handlf.github.io/ai-builders-signal-feed/ep/2026-12-06-codex</guid>
+      <enclosure url="https://github.com/handlf/ai-builders-signal-feed/releases/download/ep-2026-12-06-codex/2026-12-06-codex.mp3" length="7480518" type="audio/mpeg"/>
+      <itunes:duration>7:47</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>12月5日｜Codex生成｜Agent 交付要有现场验收</title>
       <description>基于北京时间12月5日14:27生成的 follow-builders 快照：13位 builder、25条推文、1期 Latent Space 对 Ode 的访谈。讨论前线部署、云端线程的本机边界、Agent 团队协作与内容工作流十例实验。融资、增长和产品声明按来源归属，未逐项独立核实。</description>
