@@ -23,7 +23,17 @@
       <itunes:name>handlf</itunes:name>
       <itunes:email>handlf@users.noreply.github.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Sun, 06 Dec 2026 08:35:17 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 08:37:00 GMT</lastBuildDate>
+    <item>
+      <title>12月7日｜Codex生成｜Agent 的系统工程与可核算产出</title>
+      <description>北京时间12月7日14:39上游快照：10位 builder、19条推文、1期 alphaXiv 访谈。重点讨论 AI 系统工程、企业工作流改造、token 投入回报，以及保留真人内容身份。建议为一条 Agent 或自媒体流程记录成本、验收与返工。外部观点和产品效果均按来源归属。</description>
+      <itunes:summary>北京时间12月7日14:39上游快照：10位 builder、19条推文、1期 alphaXiv 访谈。重点讨论 AI 系统工程、企业工作流改造、token 投入回报，以及保留真人内容身份。建议为一条 Agent 或自媒体流程记录成本、验收与返工。外部观点和产品效果均按来源归属。</itunes:summary>
+      <pubDate>Mon, 07 Dec 2026 08:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://handlf.github.io/ai-builders-signal-feed/ep/2026-12-07-codex</guid>
+      <enclosure url="https://github.com/handlf/ai-builders-signal-feed/releases/download/ep-2026-12-07-codex/2026-12-07-codex.mp3" length="7544436" type="audio/mpeg"/>
+      <itunes:duration>7:51</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>12月6日｜Codex生成｜Agent 越快，产品越要有边界</title>
       <description>北京时间12月6日14:28上游快照：11位 builder、22条推文、1期 Jason Fried 访谈。讨论代理活动如何淹没人、产品功能膨胀、重构指标与验证循环。建议用十例真实任务量化耗时、返工和误报；外部产品与数字按来源归属。</description>
