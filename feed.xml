@@ -23,7 +23,17 @@
       <itunes:name>handlf</itunes:name>
       <itunes:email>handlf@users.noreply.github.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Mon, 07 Dec 2026 08:37:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 08:31:24 GMT</lastBuildDate>
+    <item>
+      <title>12月8日｜Codex生成｜Agent 上下文与可验收流程</title>
+      <description>北京时间12月8日14:29上游快照：12位 builder、26条推文和1期 Multiply Labs 访谈。聚焦 Agent 的上下文、权限与验收，以及自媒体视频制作的小样验证。建议对一条流程做十次任务记录，再评估自动化收益；外部产品和效果均按来源归属。</description>
+      <itunes:summary>北京时间12月8日14:29上游快照：12位 builder、26条推文和1期 Multiply Labs 访谈。聚焦 Agent 的上下文、权限与验收，以及自媒体视频制作的小样验证。建议对一条流程做十次任务记录，再评估自动化收益；外部产品和效果均按来源归属。</itunes:summary>
+      <pubDate>Tue, 08 Dec 2026 08:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://handlf.github.io/ai-builders-signal-feed/ep/2026-12-08-codex</guid>
+      <enclosure url="https://github.com/handlf/ai-builders-signal-feed/releases/download/ep-2026-12-08-codex/2026-12-08-codex.mp3" length="5045172" type="audio/mpeg"/>
+      <itunes:duration>5:15</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>12月7日｜Codex生成｜Agent 的系统工程与可核算产出</title>
       <description>北京时间12月7日14:39上游快照：10位 builder、19条推文、1期 alphaXiv 访谈。重点讨论 AI 系统工程、企业工作流改造、token 投入回报，以及保留真人内容身份。建议为一条 Agent 或自媒体流程记录成本、验收与返工。外部观点和产品效果均按来源归属。</description>
