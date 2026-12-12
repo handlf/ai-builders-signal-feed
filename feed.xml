@@ -23,7 +23,17 @@
       <itunes:name>handlf</itunes:name>
       <itunes:email>handlf@users.noreply.github.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Fri, 11 Dec 2026 08:37:22 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 08:33:45 GMT</lastBuildDate>
+    <item>
+      <title>12月12日｜Codex生成｜新模型演示与 Agent 可靠交付</title>
+      <description>北京时间12月12日14:32上游快照：18位 builder、38条推文、1期 Factory 访谈。讨论模型演示、可维护软件、Agent 安全执行与创作者个人判断；访谈中重大密码学断言未经核实。建议用十例任务记录评估交付质量。</description>
+      <itunes:summary>北京时间12月12日14:32上游快照：18位 builder、38条推文、1期 Factory 访谈。讨论模型演示、可维护软件、Agent 安全执行与创作者个人判断；访谈中重大密码学断言未经核实。建议用十例任务记录评估交付质量。</itunes:summary>
+      <pubDate>Sat, 12 Dec 2026 08:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://handlf.github.io/ai-builders-signal-feed/ep/2026-12-12-codex</guid>
+      <enclosure url="https://github.com/handlf/ai-builders-signal-feed/releases/download/ep-2026-12-12-codex/2026-12-12-codex.mp3" length="6069300" type="audio/mpeg"/>
+      <itunes:duration>6:19</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>12月11日｜Codex生成｜从造软件到 Agent 交付验收</title>
       <description>北京时间12月11日14:35上游快照：16位 builder、34条推文和1期 Lovable 访谈。聚焦普通用户造应用背后的工程、真实缺陷评测、跨设备 Agent 的权限与验收。建议对一条 Agent 或自媒体流程做十例记录；外部规模和产品性能按来源归属。</description>
