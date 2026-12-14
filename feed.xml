@@ -23,7 +23,17 @@
       <itunes:name>handlf</itunes:name>
       <itunes:email>handlf@users.noreply.github.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Sun, 13 Dec 2026 08:31:15 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 08:34:56 GMT</lastBuildDate>
+    <item>
+      <title>12月14日｜Codex生成｜Agent原型之后，如何收敛与验收</title>
+      <description>北京时间12月14日14:46上游快照：12位 builder、28条新推文、1期 Jason Fried 访谈。聚焦产品边界、Agent 工作台成果记录、创作分发与独立验收；预测和个案按来源陈述处理。</description>
+      <itunes:summary>北京时间12月14日14:46上游快照：12位 builder、28条新推文、1期 Jason Fried 访谈。聚焦产品边界、Agent 工作台成果记录、创作分发与独立验收；预测和个案按来源陈述处理。</itunes:summary>
+      <pubDate>Mon, 14 Dec 2026 08:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://handlf.github.io/ai-builders-signal-feed/ep/2026-12-14-codex</guid>
+      <enclosure url="https://github.com/handlf/ai-builders-signal-feed/releases/download/ep-2026-12-14-codex/2026-12-14-codex.mp3" length="5299188" type="audio/mpeg"/>
+      <itunes:duration>5:31</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>12月13日｜Codex生成｜Agent并行执行与可靠交付</title>
       <description>北京时间12月13日14:32上游快照：16位 builder、28条推文、1期 Scott Wu 访谈。聚焦 Agent 企业使用、模型持续模式、并行任务和创作验证；访谈财务数字与模型宣传均按来源陈述处理。建议用十例任务记录质量和返工时间。</description>
