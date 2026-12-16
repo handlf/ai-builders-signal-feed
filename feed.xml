@@ -23,7 +23,17 @@
       <itunes:name>handlf</itunes:name>
       <itunes:email>handlf@users.noreply.github.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Tue, 15 Dec 2026 08:31:22 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 08:31:16 GMT</lastBuildDate>
+    <item>
+      <title>12月16日｜Codex生成｜Agent 验收环境与产品发布信号</title>
+      <description>北京时间12月16日14:26上游快照：17位 builder、30条新推文、1期 Harbor/Manifest 访谈。聚焦可重放的 Agent 评估、Gemini 与 Lyria 公告、Replit 自动化案例；区分官方宣称、访谈观点和可执行验证。</description>
+      <itunes:summary>北京时间12月16日14:26上游快照：17位 builder、30条新推文、1期 Harbor/Manifest 访谈。聚焦可重放的 Agent 评估、Gemini 与 Lyria 公告、Replit 自动化案例；区分官方宣称、访谈观点和可执行验证。</itunes:summary>
+      <pubDate>Wed, 16 Dec 2026 08:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://handlf.github.io/ai-builders-signal-feed/ep/2026-12-16-codex</guid>
+      <enclosure url="https://github.com/handlf/ai-builders-signal-feed/releases/download/ep-2026-12-16-codex/2026-12-16-codex.mp3" length="5602740" type="audio/mpeg"/>
+      <itunes:duration>5:50</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>12月15日｜Codex生成｜电脑操作 Agent 与高质量验收数据</title>
       <description>北京时间12月15日14:35上游快照：18位 builder、36条新推文、1期 Datalogy 嘉宾访谈。聚焦 Gemini agent 与手机组件、电脑操作实测，以及合成数据和强化学习环境质量；区分官方公告、个人试玩与预测。</description>
