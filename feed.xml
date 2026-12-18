@@ -23,7 +23,17 @@
       <itunes:name>handlf</itunes:name>
       <itunes:email>handlf@users.noreply.github.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Thu, 17 Dec 2026 08:39:29 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 08:43:03 GMT</lastBuildDate>
+    <item>
+      <title>12月18日｜Codex生成｜Agent工程从运行走向治理</title>
+      <description>北京时间12月18日14:26上游快照：16位 builder、38条推文、1期 LangChain 访谈。聚焦长任务轨迹、权限与成本治理，以及内容创作的可验证实验；产品公告和嘉宾主张均按原始来源标注。</description>
+      <itunes:summary>北京时间12月18日14:26上游快照：16位 builder、38条推文、1期 LangChain 访谈。聚焦长任务轨迹、权限与成本治理，以及内容创作的可验证实验；产品公告和嘉宾主张均按原始来源标注。</itunes:summary>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://handlf.github.io/ai-builders-signal-feed/ep/2026-12-18-codex</guid>
+      <enclosure url="https://github.com/handlf/ai-builders-signal-feed/releases/download/ep-2026-12-18-codex/2026-12-18-codex.mp3" length="9622644" type="audio/mpeg"/>
+      <itunes:duration>10:01</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>12月17日｜Codex生成｜原创创作与长任务验收</title>
       <description>北京时间12月17日14:27上游快照：15位 builder、31条新推文、1期 Dyno 生物技术访谈。聚焦原创素材驱动的 Agent 创作、长任务节点验收与有对照的实验设计；区分嘉宾陈述、公司公告和独立验证。</description>
