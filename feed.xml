@@ -23,7 +23,17 @@
       <itunes:name>handlf</itunes:name>
       <itunes:email>handlf@users.noreply.github.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Fri, 18 Dec 2026 08:43:03 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 08:35:52 GMT</lastBuildDate>
+    <item>
+      <title>12月19日｜Codex生成｜Agent协作需要可追溯的交付</title>
+      <description>北京时间12月19日14:25上游快照：12位 builder、29条推文、1期 Atlassian CEO 访谈。讨论人和 Agent 协作、工作流上下文与发布前安全检查；产品数字及未来预测均按原始来源标注。</description>
+      <itunes:summary>北京时间12月19日14:25上游快照：12位 builder、29条推文、1期 Atlassian CEO 访谈。讨论人和 Agent 协作、工作流上下文与发布前安全检查；产品数字及未来预测均按原始来源标注。</itunes:summary>
+      <pubDate>Sat, 19 Dec 2026 08:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://handlf.github.io/ai-builders-signal-feed/ep/2026-12-19-codex</guid>
+      <enclosure url="https://github.com/handlf/ai-builders-signal-feed/releases/download/ep-2026-12-19-codex/2026-12-19-codex.mp3" length="5245620" type="audio/mpeg"/>
+      <itunes:duration>5:28</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>12月18日｜Codex生成｜Agent工程从运行走向治理</title>
       <description>北京时间12月18日14:26上游快照：16位 builder、38条推文、1期 LangChain 访谈。聚焦长任务轨迹、权限与成本治理，以及内容创作的可验证实验；产品公告和嘉宾主张均按原始来源标注。</description>
