@@ -23,7 +23,17 @@
       <itunes:name>handlf</itunes:name>
       <itunes:email>handlf@users.noreply.github.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Mon, 21 Dec 2026 08:31:06 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 08:34:34 GMT</lastBuildDate>
+    <item>
+      <title>12月23日｜Codex生成｜Agent 权限边界与可验收交付</title>
+      <description>北京时间12月23日14:28上游快照：15位 builder、29条推文、1期 No Priors 访谈。聚焦 Agent 权限与审计、批处理成本、3D 内容展示；区分转述、产品宣传与已验证事实。</description>
+      <itunes:summary>北京时间12月23日14:28上游快照：15位 builder、29条推文、1期 No Priors 访谈。聚焦 Agent 权限与审计、批处理成本、3D 内容展示；区分转述、产品宣传与已验证事实。</itunes:summary>
+      <pubDate>Wed, 23 Dec 2026 08:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://handlf.github.io/ai-builders-signal-feed/ep/2026-12-23-codex</guid>
+      <enclosure url="https://github.com/handlf/ai-builders-signal-feed/releases/download/ep-2026-12-23-codex/2026-12-23-codex.mp3" length="5168436" type="audio/mpeg"/>
+      <itunes:duration>5:23</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>12月21日｜Codex生成｜Agent 创意与自动化都要先会评估</title>
       <description>北京时间12月21日14:35上游快照：11位 builder、19条推文、1期 Kenneth Stanley 访谈。聚焦创意验证、企业 Agent 流程评估与内容质量；受访者观点和转述事件均标明证据边界。</description>
