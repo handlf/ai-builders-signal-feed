@@ -23,7 +23,17 @@
       <itunes:name>handlf</itunes:name>
       <itunes:email>handlf@users.noreply.github.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Wed, 23 Dec 2026 08:34:34 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 08:32:40 GMT</lastBuildDate>
+    <item>
+      <title>12月24日｜Codex生成｜Agent 交付瓶颈与知识管理</title>
+      <description>北京时间12月24日14:28上游快照：17位 builder、34条推文、1期 Every 访谈。聚焦 Claude 辅助开发后的审批与交付、Agent 上下文、成本边界及内容信号验证；区分访谈自述、政策主张与已核验事实。</description>
+      <itunes:summary>北京时间12月24日14:28上游快照：17位 builder、34条推文、1期 Every 访谈。聚焦 Claude 辅助开发后的审批与交付、Agent 上下文、成本边界及内容信号验证；区分访谈自述、政策主张与已核验事实。</itunes:summary>
+      <pubDate>Thu, 24 Dec 2026 08:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://handlf.github.io/ai-builders-signal-feed/ep/2026-12-24-codex</guid>
+      <enclosure url="https://github.com/handlf/ai-builders-signal-feed/releases/download/ep-2026-12-24-codex/2026-12-24-codex.mp3" length="10357620" type="audio/mpeg"/>
+      <itunes:duration>10:47</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>12月23日｜Codex生成｜Agent 权限边界与可验收交付</title>
       <description>北京时间12月23日14:28上游快照：15位 builder、29条推文、1期 No Priors 访谈。聚焦 Agent 权限与审计、批处理成本、3D 内容展示；区分转述、产品宣传与已验证事实。</description>
