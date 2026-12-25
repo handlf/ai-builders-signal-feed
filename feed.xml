@@ -23,7 +23,17 @@
       <itunes:name>handlf</itunes:name>
       <itunes:email>handlf@users.noreply.github.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Thu, 24 Dec 2026 08:32:40 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 08:39:24 GMT</lastBuildDate>
+    <item>
+      <title>12月25日｜Codex生成｜代码验证与 Agent 权限</title>
+      <description>北京时间12月25日14:28上游快照：15位 builder、26条推文、1期 Latent Space 访谈。聚焦代码验证的误报与漏报、Agent 权限边界和真实交付吞吐；区分公司自述、个人实验与已核验事实。</description>
+      <itunes:summary>北京时间12月25日14:28上游快照：15位 builder、26条推文、1期 Latent Space 访谈。聚焦代码验证的误报与漏报、Agent 权限边界和真实交付吞吐；区分公司自述、个人实验与已核验事实。</itunes:summary>
+      <pubDate>Fri, 25 Dec 2026 08:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://handlf.github.io/ai-builders-signal-feed/ep/2026-12-25-codex</guid>
+      <enclosure url="https://github.com/handlf/ai-builders-signal-feed/releases/download/ep-2026-12-25-codex/2026-12-25-codex.mp3" length="9367186" type="audio/mpeg"/>
+      <itunes:duration>9:45</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>12月24日｜Codex生成｜Agent 交付瓶颈与知识管理</title>
       <description>北京时间12月24日14:28上游快照：17位 builder、34条推文、1期 Every 访谈。聚焦 Claude 辅助开发后的审批与交付、Agent 上下文、成本边界及内容信号验证；区分访谈自述、政策主张与已核验事实。</description>
