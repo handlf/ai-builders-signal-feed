@@ -23,7 +23,17 @@
       <itunes:name>handlf</itunes:name>
       <itunes:email>handlf@users.noreply.github.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Fri, 25 Dec 2026 08:39:24 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 08:37:18 GMT</lastBuildDate>
+    <item>
+      <title>12月26日｜Codex生成｜Agent 团队的验收与持续迭代</title>
+      <description>北京时间12月26日14:26上游快照：9位 builder、18条推文、1期 No Priors 访谈。聚焦持续迭代少数项目、为 Agent 团队设定验收标准和权限边界；区分受访者预测、未核实数学断言与可执行实验。</description>
+      <itunes:summary>北京时间12月26日14:26上游快照：9位 builder、18条推文、1期 No Priors 访谈。聚焦持续迭代少数项目、为 Agent 团队设定验收标准和权限边界；区分受访者预测、未核实数学断言与可执行实验。</itunes:summary>
+      <pubDate>Sat, 26 Dec 2026 08:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://handlf.github.io/ai-builders-signal-feed/ep/2026-12-26-codex</guid>
+      <enclosure url="https://github.com/handlf/ai-builders-signal-feed/releases/download/ep-2026-12-26-codex/2026-12-26-codex.mp3" length="6391317" type="audio/mpeg"/>
+      <itunes:duration>6:39</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>12月25日｜Codex生成｜代码验证与 Agent 权限</title>
       <description>北京时间12月25日14:28上游快照：15位 builder、26条推文、1期 Latent Space 访谈。聚焦代码验证的误报与漏报、Agent 权限边界和真实交付吞吐；区分公司自述、个人实验与已核验事实。</description>
