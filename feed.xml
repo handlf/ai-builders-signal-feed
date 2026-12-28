@@ -23,7 +23,17 @@
       <itunes:name>handlf</itunes:name>
       <itunes:email>handlf@users.noreply.github.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Sun, 27 Dec 2026 08:34:37 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 08:41:44 GMT</lastBuildDate>
+    <item>
+      <title>12月28日｜Codex生成｜Agent 脚手架该何时拆</title>
+      <description>北京时间12月28日14:37上游快照：8位 builder、15条推文、1期旧算力访谈。聚焦 Aaron Levie 的 Agent 架构更新主张、Peter Yang 的并行与深入工作取舍，以及算力采购中的证据边界；访谈数字与外链内容未独立核实。</description>
+      <itunes:summary>北京时间12月28日14:37上游快照：8位 builder、15条推文、1期旧算力访谈。聚焦 Aaron Levie 的 Agent 架构更新主张、Peter Yang 的并行与深入工作取舍，以及算力采购中的证据边界；访谈数字与外链内容未独立核实。</itunes:summary>
+      <pubDate>Mon, 28 Dec 2026 08:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://handlf.github.io/ai-builders-signal-feed/ep/2026-12-28-codex</guid>
+      <enclosure url="https://github.com/handlf/ai-builders-signal-feed/releases/download/ep-2026-12-28-codex/2026-12-28-codex.mp3" length="7949940" type="audio/mpeg"/>
+      <itunes:duration>8:17</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>12月27日｜Codex生成｜Agent 决策记录与交付验收</title>
       <description>北京时间12月27日14:26上游快照：11位 builder、23条推文、1期 Latent Space 访谈。聚焦 Agent 的设计决策记录、软件上线后的维护与独立验收；Goodfire 的模型内部监测是受访者介绍的研究方向，相关安全数字未独立核实。</description>
